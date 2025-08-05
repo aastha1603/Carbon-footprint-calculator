@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carbon Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Carbon Footprint Calculator</h1>
+    <form id="footprintForm">
+      <label>Electricity used (kWh/month):</label>
+      <input type="number" id="electricity" required>
+
+      <label>Fuel used (litres/month):</label>
+      <input type="number" id="fuel" required>
+
+      <label>Waste produced (kg/month):</label>
+      <input type="number" id="waste" required>
+
+      <button type="submit">Calculate</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

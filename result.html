@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Footprint Result</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Your Carbon Footprint</h1>
+    <p id="resultText"></p>
+    <a href="calculator.html"><button>Recalculate</button></a>
+  </div>
+
+  <script>
+    const result = localStorage.getItem('carbonFootprint');
+    const resultText = document.getElementById('resultText');
+    if (result) {
+      resultText.innerText = `Your monthly carbon footprint is approximately ${result} kg of CO₂.`;
+    } else {
+      resultText.innerText = 'No data found. Please go back and calculate.';
+    }
+  </script>
+</body>
+</html>
